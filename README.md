@@ -1,2 +1,2 @@
 # zcmd
-ZCMD (by Zeex)
+ZCMD By https://github.com/Zeex
